@@ -1,0 +1,2 @@
+event_id,timestamp_utc,sensor_id,freq_mhz,bandwidth_khz,rssi_dbm,duration_ms,lat,lon,event_type,confidence,raw_timestamp_utc,raw_freq_mhz
+EVT_000503,,SEN_04,913.71,22.1,-83.0,70.0,32.1122,34.9041,narrowband,0.55,not_a_time,913.71
